@@ -1,0 +1,5 @@
+¿ Qué hace la ruta?
+La ruta POST/ reporte recibe datos enviados por el usuario en el cuerpo de la solicitud, para ello usa req. body. mensaje para capturar el texto que se envía y responde con un JSON confirmando que el reporte fue recibido, es decir, es una ruta para crear o enviar información al servidor, no solo para consultarla .
+
+¿Para qué podría servir en una aplicación comunitaria?
+Serviría para que los vecinos envíen reportes de problemas del barrio como calles dañadas, cortes de luz, basura acumulada o emergencias. En lugar de usar WhatsApp desordenado, mejor podemos hacerlo a través de una app o formulario web, en el que todos los reportes llegan al mismo sistema y quedan organizados para que por ejemplo los líderes comunitarios a la Junta de Acción Comunal pueda revisarlos, priorizarlos y darles seguimiento desde un solo lugar.
